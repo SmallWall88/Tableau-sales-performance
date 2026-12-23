@@ -1,0 +1,15 @@
+[
+  {
+    "source": "Murillo_Bernardo_SalesAnalysis.twbx",
+    "worksheets": [
+      "Profit Ratio by Product Line",
+      "Sales by Month",
+      "Sales by Product Line",
+      "Sales by Product Line and Year",
+      "Sales by Status",
+      "Sales by Year"
+    ],
+    "dashboards": [],
+    "stories": []
+  }
+]
